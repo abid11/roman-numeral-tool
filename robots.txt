@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roman-numeral-tool.vercel.app/sitemap.xml
